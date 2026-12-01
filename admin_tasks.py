@@ -5,7 +5,7 @@ from datetime import datetime
 def generar_reporte():
     """Genera un reporte del estado de la app"""
     timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-    print("=" * 50)
+    print("="*50)
     print("📊 REPORTE DE LA APLICACIÓN")
     print("=" * 50)
     print(f"Fecha/Hora: {timestamp}")
