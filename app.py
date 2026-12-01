@@ -14,7 +14,7 @@ def graceful_shutdown(signum, frame):
     print("\n⏹️  Señal de cierre recibida. Cerrando app limpiamente...")
     app_running = False
 
-
+#
 # Registra la función para escuchar SIGTERM
 signal.signal(signal.SIGTERM, graceful_shutdown)
 # También escucha Ctrl+C (SIGINT) en desarrollo
