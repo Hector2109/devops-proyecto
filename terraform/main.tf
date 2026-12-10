@@ -1,3 +1,5 @@
+# Comentario de test
+
 resource "azurerm_resource_group" "main" {
   name     = "rg-${var.environment}-devops"
   location = var.location
